@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ArcadeMaze Studio | Galería</title>
+    <style>
+        body {
+            background-color: #050510;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #0a0a24;
+            padding: 18px 0;
+            border-bottom: 3px solid #1919a6;
+            box-shadow: 0 0 18px #1919a6;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 12px;
+        }
+        nav ul li a {
+            color: #ffff00;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 10px 20px;
+            border: 2px solid #ffff00;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        nav ul li a:hover {
+            background-color: #ffff00;
+            color: #050510;
+            box-shadow: 0 0 15px #ffff00;
+        }
+        main {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 30px;
+            background-color: #0b0b1e;
+            border: 2px solid #1919a6;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(25, 25, 166, 0.7);
+        }
+        h1 {
+            color: #ffff00;
+            font-size: 36px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 12px #ffae00;
+            margin-bottom: 25px;
+        }
+        table {
+            margin: 0 auto;
+            border-collapse: separate;
+            border-spacing: 18px;
+        }
+        td {
+            background-color: #121232;
+            border: 2px solid #00f0ff;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 0 12px rgba(0, 240, 255, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        td:hover {
+            transform: scale(1.05);
+            border-color: #ffff00;
+            box-shadow: 0 0 20px rgba(255, 255, 0, 0.7);
+        }
+        td img {
+            border-radius: 8px;
+            margin-bottom: 10px;
+            background-color: #000000;
+        }
+        td small {
+            display: block;
+            color: #00f0ff;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .btn-volver {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #ff0055;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            text-transform: uppercase;
+            box-shadow: 0 0 15px rgba(255, 0, 85, 0.6);
+            transition: all 0.3s ease;
+        }
+        .btn-volver:hover {
+            background-color: #ffff00;
+            color: #050510;
+            box-shadow: 0 0 18px #ffff00;
+        }
+        footer {
+            background-color: #0a0a24;
+            border-top: 3px solid #1919a6;
+            padding: 20px;
+            color: #8888cc;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería Arcade</a></li>
+            <li><a href="info.html">Datos y Multimedia</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Galería de Personajes y Niveles</h1>
+
+        <table>
+            <!-- FILA 1 -->
+            <tr>
+                <td align="center">
+                    <img src="laberinto.jpg" alt="Laberinto Clásico" width="220"><br>
+                    <small>Nivel 1: Laberinto Clásico</small>
+                </td>
+                <td align="center">
+                    <img src="neon.jpg" alt="Laberinto Neón" width="220"><br>
+                    <small>Modo Futuro: Laberinto Neón</small>
+                </td>
+                <td align="center">
+                    <img src="pantalla.jpg" alt="Pantalla de Inicio" width="220"><br>
+                    <small>Pantalla principal del juego</small>
+                </td>
+            </tr>
+            <!-- FILA 2 -->
+            <tr>
+                <td align="center">
+                    <img src="rojo.jpg" alt="Fantasma Rojo" width="220"><br>
+                    <small>Blinky: El perseguidor veloz</small>
+                </td>
+                <td align="center">
+                    <img src="rosa.jpg" alt="Fantasma Rosa" width="220"><br>
+                    <small>Pinky: Estratega de emboscadas</small>
+                </td>
+                <td align="center">
+                    <img src="azul.jpg" alt="Fantasma Azul" width="220"><br>
+                    <small>Inky: Movimiento impredecible</small>
+                </td>
+            </tr>
+            <!-- FILA 3 -->
+            <tr>
+                <td align="center">
+                    <img src="naranja.jpg" alt="Fantasma Naranja" width="220"><br>
+                    <small>Clyde: Patrulla aleatoria</small>
+                </td>
+                <td align="center">
+                    <img src="cereza.jpg" alt="Ítem Cereza" width="220"><br>
+                    <small>Bonus: Cerezas de 100 puntos</small>
+                </td>
+                <td align="center">
+                    <img src="arcade.jpg" alt="Máquina Arcade" width="220"><br>
+                    <small>Edición física para salón Arcade</small>
+                </td>
+            </tr>
+        </table>
+
+        <a href="index.html" class="btn-volver">&larr; Volver al Inicio</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ArcadeMaze Studio. Todos los derechos reservados. | Insert Coin to Continue</p>
+    </footer>
+
+</body>
+</html>

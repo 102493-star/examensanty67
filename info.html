@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ArcadeMaze Studio | Datos y Multimedia</title>
+    <style>
+        body {
+            background-color: #050510;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #0a0a24;
+            padding: 18px 0;
+            border-bottom: 3px solid #1919a6;
+            box-shadow: 0 0 18px #1919a6;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 12px;
+        }
+        nav ul li a {
+            color: #ffff00;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 10px 20px;
+            border: 2px solid #ffff00;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        nav ul li a:hover {
+            background-color: #ffff00;
+            color: #050510;
+            box-shadow: 0 0 15px #ffff00;
+        }
+        main {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 30px;
+            background-color: #0b0b1e;
+            border: 2px solid #1919a6;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(25, 25, 166, 0.7);
+        }
+        h1 {
+            color: #ffff00;
+            font-size: 36px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 12px #ffae00;
+        }
+        h2 {
+            color: #00f0ff;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-top: 35px;
+            text-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+        }
+        .datos-lista {
+            list-style: none;
+            padding: 0;
+            max-width: 650px;
+            margin: 15px auto;
+            text-align: left;
+        }
+        .datos-lista li {
+            background-color: #121232;
+            border-left: 4px solid #ffff00;
+            padding: 12px 18px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+        }
+        table {
+            width: 85%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #121232;
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.25);
+        }
+        th {
+            background-color: #1919a6;
+            color: #ffff00;
+            padding: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 1px solid #00f0ff;
+        }
+        td {
+            padding: 12px;
+            border: 1px solid #1919a6;
+            color: #e0e0ff;
+        }
+        tr:hover td {
+            background-color: #1b1b4b;
+        }
+        iframe {
+            border: 3px solid #ff0055;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(255, 0, 85, 0.6);
+            margin-top: 10px;
+        }
+        .enlace-externo {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 24px;
+            border: 2px solid #00f0ff;
+            color: #00f0ff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .enlace-externo:hover {
+            background-color: #00f0ff;
+            color: #050510;
+            box-shadow: 0 0 15px #00f0ff;
+        }
+        footer {
+            background-color: #0a0a24;
+            border-top: 3px solid #1919a6;
+            padding: 20px;
+            color: #8888cc;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería Arcade</a></li>
+            <li><a href="info.html">Datos y Multimedia</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Datos del Estudio y Catálogo</h1>
+
+        <h2>5 Datos Clave</h2>
+        <ul class="datos-lista">
+            <li>Estudio independiente fundado en 2023 en Ciudad de México.</li>
+            <li>Especializados en videojuegos de laberintos y mecánica arcade clásica.</li>
+            <li>Más de 250 niveles diseñados a mano por nuestro equipo creativo.</li>
+            <li>Motor optimizado para correr a 60 FPS en cualquier computadora.</li>
+            <li>Inspirados en las leyendas de Bandai Namco de los años 80.</li>
+        </ul>
+
+        <h2>Ficha Técnica de Nuestros Videojuegos</h2>
+        <table>
+            <tr>
+                <th>Título</th>
+                <th>Modo de Juego</th>
+                <th>Plataformas</th>
+                <th>Lanzamiento</th>
+            </tr>
+            <tr>
+                <td>Pac-Maze Classic</td>
+                <td>1 Jugador (Arcade)</td>
+                <td>PC, Navegador Web</td>
+                <td>2024</td>
+            </tr>
+            <tr>
+                <td>Neon Ghost Hunt</td>
+                <td>Cooperativo 2 Jugadores</td>
+                <td>PC, Nintendo Switch</td>
+                <td>2025</td>
+            </tr>
+            <tr>
+                <td>Super Arcade Championship</td>
+                <td>Multijugador Online</td>
+                <td>PC, PS5, Xbox</td>
+                <td>2026</td>
+            </tr>
+        </table>
+
+        <h2>Gameplay y Tráiler Oficial</h2>
+        <iframe width="400" height="225" src="https://www.youtube.com/embed/dScq4P5gn4A" title="Gameplay Pac-Man Arcade" frameborder="0" allowfullscreen></iframe>
+
+        <br>
+        <a href="https://www.bandainamcoent.com" target="_blank" class="enlace-externo">Visitar sitio oficial de Bandai Namco Entertainment &nearr;</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ArcadeMaze Studio. Todos los derechos reservados. | Insert Coin to Continue</p>
+    </footer>
+
+</body>
+</html>

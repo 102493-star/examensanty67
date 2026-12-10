@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ArcadeMaze Studio | Contacto</title>
+    <style>
+        body {
+            background-color: #050510;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #0a0a24;
+            padding: 18px 0;
+            border-bottom: 3px solid #1919a6;
+            box-shadow: 0 0 18px #1919a6;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 12px;
+        }
+        nav ul li a {
+            color: #ffff00;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 10px 20px;
+            border: 2px solid #ffff00;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        nav ul li a:hover {
+            background-color: #ffff00;
+            color: #050510;
+            box-shadow: 0 0 15px #ffff00;
+        }
+        main {
+            max-width: 650px;
+            margin: 35px auto;
+            padding: 35px;
+            background-color: #0b0b1e;
+            border: 2px solid #1919a6;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(25, 25, 166, 0.7);
+        }
+        h1 {
+            color: #ffff00;
+            font-size: 32px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 12px #ffae00;
+            margin-bottom: 25px;
+        }
+        form {
+            text-align: left;
+        }
+        label {
+            color: #00f0ff;
+            font-weight: bold;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            background-color: #121232;
+            color: #ffffff;
+            border: 2px solid #1919a6;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 6px;
+            font-size: 15px;
+            font-family: inherit;
+        }
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #ffff00;
+            box-shadow: 0 0 12px rgba(255, 255, 0, 0.5);
+        }
+        button {
+            width: 100%;
+            background-color: #ffff00;
+            color: #050510;
+            font-weight: bold;
+            font-size: 18px;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            margin-top: 10px;
+            box-shadow: 0 0 15px rgba(255, 255, 0, 0.6);
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background-color: #00f0ff;
+            box-shadow: 0 0 20px #00f0ff;
+        }
+        footer {
+            background-color: #0a0a24;
+            border-top: 3px solid #1919a6;
+            padding: 20px;
+            color: #8888cc;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería Arcade</a></li>
+            <li><a href="info.html">Datos y Multimedia</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Registro de Jugadores y Contacto</h1>
+
+        <form action="#" method="post">
+            <p>
+                <label for="nombre">Nombre o Alias Arcade:</label><br>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. PacMaster99" required>
+            </p>
+
+            <p>
+                <label for="correo">Correo electrónico:</label><br>
+                <input type="email" id="correo" name="correo" placeholder="jugador@ejemplo.com" required>
+            </p>
+
+            <p>
+                <label for="opcion">Selecciona una opción:</label><br>
+                <select id="opcion" name="opcion">
+                    <option value="torneo">Inscripción a Torneo High-Score</option>
+                    <option value="beta">Probar versión Beta</option>
+                    <option value="comentario">Sugerencia de niveles</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" cols="40" placeholder="Escribe tu mensaje o récord aquí..." required></textarea>
+            </p>
+
+            <button type="submit">Enviar Registro</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ArcadeMaze Studio. Todos los derechos reservados. | Insert Coin to Continue</p>
+    </footer>
+
+</body>
+</html>
